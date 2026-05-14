@@ -1,0 +1,63 @@
+#Agregar{
+    -fx-background-color:  #008000;
+    -fx-text-fill:#ffffff;
+    -fx-font-family: "Constantia";
+    -fx-font-size: 16px;
+}
+
+
+#TxtCedula{
+    -fx-border-color: #008000;
+}
+#TxtNombre{
+    -fx-border-color: #008000;
+}
+#TxtSaldo{
+    -fx-border-color: #008000;
+}
+#FechaN{
+    -fx-border-color: #008000;
+}
+#DireccionH{
+    -fx-border-color: #008000;
+}
+
+
+#Tabla{
+    -fx-border-color: #008000;
+}
+#ColCedula{
+    -fx-border-color: #008000;
+}
+#ColNombre{
+    -fx-border-color: #008000;
+}
+#ColSaldo{
+    -fx-border-color: #008000;
+}
+#ColUltimoM{
+    -fx-border-color: #008000;
+}
+#ColFechaUM{
+    -fx-border-color: #008000;
+}
+#ColIntereses{
+    -fx-border-color: #008000;
+}
+#Usuario{
+    -fx-border-color: #008000;
+}
+#Contraseña{
+    -fx-border-color: #008000;
+}
+#TxtDireccionH{
+    -fx-border-color: #008000;
+}
+#TxtUsuario{
+    -fx-border-color: #008000;
+}
+
+
+.mainFxmlClass {
+
+}

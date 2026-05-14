@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="268.0" prefWidth="602.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="UsuarioController">
+    <stylesheets>
+        <URL value="@usuario.css" />
+    </stylesheets>
+   <children>
+      <Button fx:id="HacerDeposito" layoutX="221.0" layoutY="189.0" mnemonicParsing="false" text="Deposito" />
+      <Button fx:id="HacerRetiro" layoutX="384.0" layoutY="189.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="95.0" text="Retiro" />
+      <AnchorPane prefHeight="275.0" prefWidth="135.0" style="-fx-background-color: #008000;">
+         <children>
+            <ImageView fitHeight="88.0" fitWidth="99.0" layoutX="14.0" layoutY="17.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Imagenes/Krillin.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="11.0" layoutY="96.0" prefHeight="27.0" prefWidth="113.0" text="BIENVENIDO" textFill="WHITE">
+               <font>
+                  <Font name="Constantia" size="18.0" />
+               </font>
+            </Label>
+            <Label layoutX="43.0" layoutY="120.0" prefHeight="27.0" prefWidth="50.0" text="USER" textFill="WHITE">
+               <font>
+                  <Font name="Constantia" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="131.0" layoutY="-2.0" prefHeight="10.0" prefWidth="471.0" style="-fx-background-color: #008000;" />
+      <AnchorPane layoutX="592.0" layoutY="-34.0" prefHeight="308.0" prefWidth="10.0" style="-fx-background-color: #008000;" />
+      <Label fx:id="MostrarF" layoutX="141.0" layoutY="13.0" prefHeight="27.0" prefWidth="290.0" text="Fecha actual:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <DatePicker fx:id="FechaED" layoutX="280.0" layoutY="26.0" visible="false" />
+      <Label fx:id="MostrarN" layoutX="141.0" layoutY="40.0" prefHeight="27.0" prefWidth="407.0" text="Nombre del Usuario:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <AnchorPane layoutX="117.0" layoutY="68.0" prefHeight="10.0" prefWidth="480.0" style="-fx-background-color: #008000;" />
+      <Label fx:id="MostrarS" layoutX="141.0" layoutY="85.0" prefHeight="27.0" prefWidth="407.0" text="Saldo acutal:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="154.0" layoutY="131.0" prefHeight="27.0" prefWidth="407.0" text="¿Qué proceso quieres hacer el dia de hoy? ">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <AnchorPane layoutX="122.0" layoutY="265.0" prefHeight="10.0" prefWidth="480.0" style="-fx-background-color: #008000;" />
+      <AnchorPane layoutX="117.0" layoutY="120.0" prefHeight="10.0" prefWidth="480.0" style="-fx-background-color: #008000;" />
+      <ImageView fitHeight="27.0" fitWidth="26.0" layoutX="562.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Imagenes/leaf-nature-forest-brand-plant_icon-icons.com_59259.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="479.0" prefWidth="581.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="LoginController">
+     <left>
+      <AnchorPane prefHeight="479.0" prefWidth="175.0" style="-fx-background-color: #008000;" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="111.0" fitWidth="111.0" layoutX="32.0" layoutY="44.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Imagenes/bank_icon-icons.com_53114.png" />
+               </image>
+            </ImageView>
+         
+         </children>
+      </AnchorPane>
+   </left>
+   <center>
+      <AnchorPane prefHeight="431.0" prefWidth="385.0" style="-fx-background-color: #FFFFFF;" BorderPane.alignment="CENTER">
+         <children>
+            <AnchorPane layoutX="47.0" layoutY="75.0" prefHeight="310.0" prefWidth="313.0" style="-fx-border-color: #008000;">
+               <children>
+                  <ImageView fitHeight="40.0" fitWidth="49.0" layoutX="54.0" layoutY="20.0" nodeOrientation="RIGHT_TO_LEFT" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@Imagenes/leaf-nature-forest-brand-plant_icon-icons.com_59259.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="39.0" fitWidth="41.0" layoutX="233.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@Imagenes/leaf-nature-forest-brand-plant_icon-icons.com_59259.png" />
+                     </image>
+                  </ImageView>
+                  <Label layoutX="90.0" layoutY="28.0" text="GREEN LEAF">
+                     <font>
+                        <Font name="Constantia" size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="60.0" layoutY="151.0" text="Contraseña:">
+                     <font>
+                        <Font name="Constantia" size="16.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="Entrar" layoutX="92.0" layoutY="231.0" mnemonicParsing="false" prefHeight="34.0" prefWidth="137.0" style="-fx-background-color: #008000;" text="Entrar" textFill="WHITE">
+                     <font>
+                        <Font name="Constantia" size="16.0" />
+                     </font>
+                  </Button>
+               </children>
+            </AnchorPane>
+            <PasswordField fx:id="Contraseña" layoutX="103.0" layoutY="244.0" prefHeight="38.0" prefWidth="209.0" style="-fx-border-color: #008000; -fx-background-color: transparent;" />
+            <TextField fx:id="Usuario" layoutX="103.0" layoutY="175.0" prefHeight="37.0" prefWidth="208.0" style="-fx-background-color: transparent; -fx-border-color: #008000;" />
+            <Label layoutX="103.0" layoutY="154.0" text="Usuario:">
+               <font>
+                  <Font name="Constantia" size="16.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>

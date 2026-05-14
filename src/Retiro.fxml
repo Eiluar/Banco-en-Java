@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="343.0" prefWidth="378.0" style="-fx-background-color: #FFFFFF;" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="RetiroController">
+    <stylesheets>
+        <URL value="@retiro.css" />
+    </stylesheets>
+   <children>
+      <AnchorPane prefHeight="343.0" prefWidth="10.0" style="-fx-background-color: #008000;" />
+      <AnchorPane layoutX="6.0" prefHeight="10.0" prefWidth="362.0" style="-fx-background-color: #008000;" />
+      <AnchorPane layoutX="6.0" layoutY="333.0" prefHeight="10.0" prefWidth="362.0" style="-fx-background-color: #008000;" />
+      <AnchorPane layoutX="368.0" prefHeight="343.0" prefWidth="10.0" style="-fx-background-color: #008000;" />
+      <Label layoutX="155.0" layoutY="14.0" text="Retiro">
+         <font>
+            <Font name="Constantia" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="saldoLabel" layoutX="14.0" layoutY="50.0" prefHeight="27.0" prefWidth="287.0" text="Dinero total en la cuenta:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="79.0" layoutY="85.0" text="Ingrese el monto deseado:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="TxtMonto" layoutX="110.0" layoutY="123.0" />
+      <Label layoutX="70.0" layoutY="172.0" text="Ingrese el numero del monto:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="TxtNumeroN" layoutX="110.0" layoutY="199.0" />
+      <Label fx:id="MostrarF" layoutX="14.0" layoutY="289.0" prefHeight="27.0" prefWidth="351.0" text="Fecha de ejecucion del deposito:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <DatePicker fx:id="FechaED" layoutX="144.0" layoutY="290.0" visible="false" />
+      <Button fx:id="RealizarR" layoutX="126.0" layoutY="244.0" mnemonicParsing="false" text="Relizar Retiro" />
+      <ImageView fitHeight="27.0" fitWidth="29.0" layoutX="338.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Imagenes/leaf-nature-forest-brand-plant_icon-icons.com_59259.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

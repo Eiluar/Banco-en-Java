@@ -1,0 +1,16 @@
+#RealizarR{
+    -fx-font-family: "Constantia";
+    -fx-font-size: 16px;
+    -fx-background-color: #008000;
+    -fx-text-fill:#FFFFFF;
+}
+#TxtNumeroN{
+    -fx-border-color: #008000;
+}
+#TxtMonto{
+    -fx-border-color: #008000;
+}
+
+.mainFxmlClass {
+
+}
